@@ -10,7 +10,7 @@
   * [permissions](Linux/permissions.md)
   * [samba](Linux/samba.md)
   * [tmux](Linux/tmux.md)
-  * [vifm](vifm.md)
+  * [vifm](wiki/vifm.md)
   * [vim](Linux/vim.md)
   * [mount](Linux/mount.md)
   * [ansible](Linux/ansible.md)

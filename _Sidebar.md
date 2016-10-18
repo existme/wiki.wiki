@@ -2,23 +2,23 @@
 
 * Development
    * Android
-   * [IntelliJ](Development/IntelliJ/configurations)
+   * [IntelliJ](wiki/configurations)
    * markdown
-     *  [markdown-cheatsheets](Development/markdown/markdown-cheatsheet)
+     *  [markdown-cheatsheets](wiki/markdown-cheatsheet)
    * Scala
-     *  [classes](Development/Scala/classes)
-     *  [functions](Development/Scala/functions)
+     *  [classes](wiki/classes)
+     *  [functions](wiki/functions)
 * Linux
-  * [permissions](Linux/permissions)
-  * [samba](Linux/samba)
-  * [tmux](Linux/tmux)
+  * [permissions](wiki/permissions)
+  * [samba](wiki/samba)
+  * [tmux](wiki/tmux)
   * [vifm](wiki/vifm)
-  * [vim](Linux/vim)
-  * [mount](Linux/mount)
-  * [ansible](Linux/ansible)
-  * [service](Linux/service)
-  * [git](Linux/git)
-  * [users and groups](Linux/users-and-groups)
-  * [cygwin](Linux/cygwin)
-  * [ssh](Linux/ssh)
+  * [vim](wiki/vim)
+  * [mount](wiki/mount)
+  * [ansible](wiki/ansible)
+  * [service](wiki/service)
+  * [git](wiki/git)
+  * [users and groups](wiki/users-and-groups)
+  * [cygwin](wiki/cygwin)
+  * [ssh](wiki/ssh)
 

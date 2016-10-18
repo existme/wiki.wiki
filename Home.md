@@ -1,1 +1,1 @@
-Welcome to the devwiki wiki!
+Welcome to the development wiki!

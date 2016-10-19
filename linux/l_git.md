@@ -7,6 +7,8 @@ to the root of the repo, and add the following parameters to it:
 machine github.com login <username> password <password>
 ~~~
 
+**note:** at least with cygwin the .netrc file doesn't work unless it is located in the home folder.
+
 # .gitignore
 This page has many different samples for how to fill-in your patterns in
 a .gitignore file: [VisualStudio.gitignore][vs-ignore]

@@ -152,4 +152,4 @@ $ mvn clean spring-boot:run -Dspring.profiles.active=prod
 ## Activating profile in IntelliJ
 You can set the active profile in IntelliJ by going to run/debug configuration:
 
-![IntelliJ Run/Debug Configuration](../../img/ij-profile.png)
+![IntelliJ Run/Debug Configuration](img/ij-profile.png)

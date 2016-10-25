@@ -9,6 +9,7 @@
      *  [classes](classes)
      *  [functions](functions)
    * Spring
+     *  [appconfig](spring-appconfig)
      *  [test](spring-test)
      *  [arguments](spring-arguments)
      *  [cli](spring-cli)

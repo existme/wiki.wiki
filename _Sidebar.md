@@ -8,6 +8,12 @@
    * Scala
      *  [classes](classes)
      *  [functions](functions)
+   * Spring
+     *  [test](spring-test)
+     *  [arguments](spring-arguments)
+     *  [cli](spring-cli)
+     *  [hibernate](spring-hibernate)
+     *  [spring](spring)
 * Linux
   * [ansible](l_ansible)
   * [permissions](l_permissions)

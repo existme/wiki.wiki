@@ -1,17 +1,3 @@
-# Spring init
-
-To initialize a project use artificate <ic>spring-boot-simple</ic>, issue:
-
-~~~bash
-# will create a Maven Java project with groupId=com.existme.test2 , a
-# package name=com.existme.test2, using artifactId=spring-boot-simple in
-# the current folder (-x)
-
-spring init -g=com.existme.test2 -a=spring-boot-simple --package=com.existme.test2 -name=test2 -x
-
-~~~
-
-
 # Spring banner
 Create a file named <ic>banner.txt</ic> in <ic>\src\main\resources</ic>
 folder. Use [patrokjk/AscII Art Generator](http://patorjk.com/software/taag/)
@@ -42,3 +28,20 @@ new SpringApplicationBuilder(SpringBootSimpleApplication.class).profiles("prod")
     })
     .run(args);
 ~~~
+
+# Using Spring Techonologies in Spring Boot
+The key here is to get used to some of the annotations that allow you to
+use these technologies very easily. The only thing you need to know now
+is that there is an annotation called <ic>@Enable<Technology></ic> for
+each of these technologies:
+
+| Annotation              | Description                             |
+|-------------------------|-----------------------------------------|
+| @EnableJms              | Messaging with JMS technology           |
+| @EnableCaching          | Caching abstraction                     |
+| @EnableRabbit           | Messaging for the AMQP with RabbitMQ    |
+| @EnableBatchProcessing  | Spring batch                            |
+| @EnableWebSecurity      | Spring security                         |
+| @EnableRedisHttpSession | Spring session                          |
+| @EnableJpaRepositories  | Spring data                             |
+| @EnableIntegration      | Spring integration                      |

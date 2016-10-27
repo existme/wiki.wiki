@@ -9,6 +9,17 @@ parameter values, you can execute the following command:
 $ spring init --list
 ~~~
 
+To get more help on init, issue:
+~~~shell
+spring help init
+~~~
+
+The simplest form of using init, probably is:
+~~~shell
+# will create the needed boot pom in com.example package
+spring init -d=data-jpa,h2 -x mydir
+~~~
+
 ## init Samples
 
 To initialize a project use artificate <ic>spring-boot-simple</ic>, issue:
@@ -20,6 +31,11 @@ To initialize a project use artificate <ic>spring-boot-simple</ic>, issue:
 
 spring init -g=com.existme.test2 -a=spring-boot-simple --package=com.existme.test2 -name=test2 -x
 
+~~~
+
+To initiliaze the project into the folder <ic>my-dir</ic>, issue:
+~~~bash
+$ spring init -d=web,jpa my-dir
 ~~~
 
 Other samples:

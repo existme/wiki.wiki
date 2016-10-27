@@ -1,4 +1,10 @@
-#Hibernate
+#JPA
+## @Component vs @Service vs @Repository vs @Controller
+
+See this StackOverflow [question][q1]
+
+
+# Hibernate
 
 #Problems:
 
@@ -26,3 +32,5 @@ public class Journal {
         return id;
     }
 ~~~
+
+[q1] : http://stackoverflow.com/questions/6827752/whats-the-difference-between-component-repository-service-annotations-in

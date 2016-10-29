@@ -15,6 +15,8 @@
      *  [cli](spring-cli)
      *  [hibernate](spring-hibernate)
      *  [spring](spring)
+*  Fixes
+  * [vlc](vlc.md)
 * Linux
   * [ansible](l_ansible)
   * [permissions](l_permissions)
@@ -29,3 +31,48 @@
   * [cygwin](l_cygwin)
   * [ssh](l_ssh)
 
+* Introduction
+   * [Home](Home.md)
+   * [index](index.md)
+   * [README](README.md)
+   * development
+      * android
+         * [scratch](scratch.md)
+      * intelliJ
+         * [configurations](ij_configurations.md)
+      * java
+         * [java](java.md)
+      * markdown
+         * [markdown-cheatsheet](md_markdown-cheatsheet.md)
+      * scala
+         * [classes](sc_classes.md)
+         * [functions](sc_functions.md)
+      * spring
+         * [spring-appconfig](spring-appconfig.md)
+         * [spring-arguments](spring-arguments.md)
+         * [spring-cli](spring-cli.md)
+         * [spring-jpa](spring-jpa.md)
+         * [spring-test](spring-test.md)
+         * [spring](spring.md)
+   * fixes
+      * [ij-fix](ij-fix.md)
+      * [vlc](vlc.md)
+   * generalIT
+      * [interview](gi_interview.md)
+   * img
+   * linux
+      * [ansible](l_ansible.md)
+      * [build-and-install](l_build-and-install.md)
+      * [cron](l_cron.md)
+      * [cygwin](l_cygwin.md)
+      * [disk-management](l_disk-management.md)
+      * [git](l_git.md)
+      * [mount](l_mount.md)
+      * [permissions](l_permissions.md)
+      * [samba](l_samba.md)
+      * [service](l_service.md)
+      * [ssh](l_ssh.md)
+      * [tmux](l_tmux.md)
+      * [users-and-groups](l_users-and-groups.md)
+      * [vifm](l_vifm.md)
+      * [vim](l_vim.md)

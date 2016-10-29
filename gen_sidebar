@@ -1,0 +1,23 @@
+#!/usr/bin/env python
+
+import os
+
+target = open('_Sidebar.md', 'w')
+
+for dirpath, dirs, files in os.walk("."):
+    path = dirpath.split(os.sep)
+    level = len(path) - 1
+    sname = os.path.basename(dirpath)
+    if sname == '.':
+        sname = 'Introduction'
+
+    line = level * '   ' + '* ' + sname
+    target.write(line + '\r\n')
+    print line
+
+    for f in files:
+        if f.endswith('md') and not f.startswith('_') and not f == 'scratch.md':
+            strip = f.rpartition('_')[2].partition('.')
+            line = (level+1)*'   '+'* ['+strip[0]+']('+f+')'
+            target.write(line + '\r\n')
+            print line

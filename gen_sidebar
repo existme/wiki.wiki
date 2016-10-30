@@ -18,6 +18,6 @@ for dirpath, dirs, files in os.walk("."):
     for f in files:
         if f.endswith('md') and not f.startswith('_') and not f == 'scratch.md':
             strip = f.rpartition('_')[2].partition('.')
-            line = (level+1)*'   '+'* ['+strip[0]+']('+f+')'
+            line = (level+1)*'   '+'* ['+strip[0]+']('+f.partition('.')[0]+')'
             target.write(line + '\r\n')
             print line

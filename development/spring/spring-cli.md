@@ -2,6 +2,16 @@
 
 # spring init
 
+The simplest way to generate the most basic spring boot skeleton is
+issuing:
+
+~~~bash
+ spring init <foldeName>
+~~~
+
+And probably then just implementing <ic>ApplicationRunner</ic>
+[(ref)](?l=spring-arguments) interface run something.
+
 ## List dependencies
 If you are curious and want to know more about the dependencies or other
 parameter values, you can execute the following command:

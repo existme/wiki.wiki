@@ -7,9 +7,11 @@ to create a banner.
 # Running Spring boot
 
 To run a Spring Boot application either you can issue:
-~~~java
+
+~~~bash
 mvn spring-boot:run -Drun.arguments="--enable"
 ~~~
+
 Or issue:
 ~~~java
 mvn package

@@ -7,6 +7,7 @@
       * intelliJ
          * [configurations](ij_configurations)
       * java
+         * [java-collections](java-collections)
          * [java](java)
       * markdown
          * [bananadance](md_bananadance)
@@ -19,6 +20,7 @@
          * [spring-arguments](spring-arguments)
          * [spring-cli](spring-cli)
          * [spring-jpa](spring-jpa)
+         * [spring-log](spring-log)
          * [spring-test](spring-test)
          * [spring](spring)
    * fixes

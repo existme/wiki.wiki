@@ -139,13 +139,13 @@ Multiselect → Clone caret below         | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <
 
 Operation Name/Intention |  Default Windows Keybinding  
 -------------------------|------------------------------
-<kbd>⌘</kbd> | Command key </br>||||
-<kbd>⌃</kbd>  | Control key </br>||||
-<kbd>⌫</kbd> | Delete key </br>||||
-<kbd>←</kbd> | Left arrow key </br>||||
-<kbd>→</kbd> | Right arrow key </br>||||
-<kbd>↑</kbd>  | Up arrow key </br>||||
-<kbd>↓</kbd>  | Down arrow key </br>||||
-<kbd>⌥</kbd>  | Option or Alt key </br>||||
-<kbd>↩</kbd> | Return or Enter key </br>||||
-<kbd>⇧</kbd>  | Shift key </br>||||
+<kbd>⌘</kbd> | Command key </br>
+<kbd>⌃</kbd>  | Control key </br>
+<kbd>⌫</kbd> | Delete key </br>
+<kbd>←</kbd> | Left arrow key </br>
+<kbd>→</kbd> | Right arrow key </br>
+<kbd>↑</kbd>  | Up arrow key </br>
+<kbd>↓</kbd>  | Down arrow key </br>
+<kbd>⌥</kbd>  | Option or Alt key </br>
+<kbd>↩</kbd> | Return or Enter key </br>
+<kbd>⇧</kbd>  | Shift key </br>

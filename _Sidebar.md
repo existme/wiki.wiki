@@ -6,6 +6,7 @@
       * android
       * intelliJ
          * [configurations](ij_configurations)
+         * [shortcuts](ij_shortcuts)
       * java
          * [java-collections](java-collections)
          * [java](java)

@@ -137,8 +137,8 @@ Multiselect → Clone caret below         | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <
 
 # The key glyphs
 
-Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc   |
--------------------------|------------------------------|------|--|--------|
+Operation Name/Intention |  Default Windows Keybinding  
+-------------------------|------------------------------
 <kbd>⌘</kbd> | Command key </br>||||
 <kbd>⌃</kbd>  | Control key </br>||||
 <kbd>⌫</kbd> | Delete key </br>||||

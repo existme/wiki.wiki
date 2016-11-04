@@ -1,6 +1,7 @@
 # Shortcuts
 
 #Navigation
+
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
 -------------------------|------------------------------|------|--|--------
 Navigate → Class                    | <kbd>Ctrl</kbd> + <kbd>N</kbd>                         |  <kbd>⌘</kbd>+<kbd>N</kbd>     ||
@@ -64,6 +65,7 @@ My QuickList                    | <kbd>Ctrl</kbd> + <kbd>\</kbd>                
 
 
 # Code
+
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
 -------------------------|------------------------------|------|--|--------
 Code → Override method                      | <kbd>Ctrl</kbd> + <kbd>O</kbd>                        | ~ | |
@@ -91,6 +93,7 @@ Code → Folding → Collapse All               | <kbd>Ctrl</kbd> + <kbd>Alt</kb
 Edit → Find → **Highlight usage in file**| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F7</kbd>    | ~ | | Highlights the usage in file then you can navigate through highlights by pressing F3 and Shift+F3, There is more to this highlighting, for example if you put your caret on **return** keyword, you will get all the exit points; if you put it on the **implements** keyword you will get all the the implemented methods
 
 # Refactoring
+
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
 -------------------------|------------------------------|------|--|--------
 Refactor → Refactor this                    | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>    | ~ | ||
@@ -106,6 +109,7 @@ Refactor → Extract → Extract Method        | <kbd>Ctrl</kbd> + <kbd>Alt</kbd
 
 
 # Editing
+
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
 -------------------------|------------------------------|------|--|--------
 Start new line after current            | <kbd>Shift</kbd> + <kbd>↩</kbd>                                       | ~ ||
@@ -132,8 +136,9 @@ Multiselect → Clone caret below         | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <
 
 
 # The key glyphs
-Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
--------------------------|------------------------------|------|--|--------
+
+Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc   |
+-------------------------|------------------------------|------|--|--------|
 <kbd>⌘</kbd> | Command key </br>
 <kbd>⌃</kbd>  | Control key </br>
 <kbd>⌫</kbd> | Delete key </br>

@@ -118,12 +118,12 @@ Edit → Join lines                       | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> +
 Edit → Move line or selected block up/down  | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>↑ / ↓</kbd>              | ~ ||
 Edit → Delete line (yank)               | <kbd>Ctrl</kbd> + <kbd>Y</kbd>                                        | ~ ||
 Edit → Duplicate current line/selection | <kbd>Ctrl</kbd> + <kbd>D</kbd>                                        | ~ ||
-**Movement**|||||
+**Movement**||||
 Edit → Move caret to Code Block End    | <kbd>Ctrl</kbd> + <kbd>]</kbd>                                         | ~ ||
 Edit → Move caret to Code Block Start  | <kbd>Ctrl</kbd> + <kbd>[</kbd>                                         | ~ ||
 Edit → Move caret to matching brace    | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd>                      | ~ ||
 Plugins → Ace Jump → Jump              | <kbd>Ctrl</kbd> + <kbd>;</kbd>                                         | ~ ||
-**SELECTION**|||||
+**SELECTION**||||
 Edit → Expand current selection        | <kbd>Ctrl</kbd> + <kbd>W</kbd>                                         | ~ ||
 Edit → Shrink current selection        | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd>                      | ~ ||
 Edit → Column Selection Mode           | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Insert</kbd>                 | ~ ||

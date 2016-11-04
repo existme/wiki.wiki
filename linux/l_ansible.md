@@ -1,5 +1,41 @@
-#Ansible
+# Ansible
+# Become another user
+## Ensure the httpd service is running as root
+The default value of become_user is <ic>root</ic>
+~~~yaml
+- name: Ensure the httpd service is running
+  service:
+    name: httpd
+    state: started
+  become: true
+~~~
 
+## Run a command as the apache user
+
+~~~yaml
+- name: Run a command as the apache user
+  command: somecommand
+  become: true
+  become_user: apache
+~~~
+
+# Check is a path exists
+~~~yaml
+---
+- name: Check if path exists
+  stat: path=/etc/monit/conf.d
+  register: check_path
+
+- name: It exists
+  debug: msg='Yay, the path exists!'
+  when: check_path.stat.exists
+
+- name: It doesn't exist
+  debug: msg="Boohoo, the path doesn't exist..."
+  when: check_path.stat.exists == false
+~~~
+
+# Modules
 ## Frequently used ansible modules documentation
 - **templates**:  <http://docs.ansible.com/ansible/template_module.html>
   

@@ -3,7 +3,7 @@
 #Navigation
 
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
--------------------------|------------------------------|------|--|--------
+-------------------------|------------------------------|----------|----------|----------
 Navigate → Class                    | <kbd>Ctrl</kbd> + <kbd>N</kbd>                         |  <kbd>⌘</kbd>+<kbd>N</kbd>     ||
 Navigate → File                     | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>N</kbd>      | ~ ||
 Navigate → Symbol                   | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> +<kbd>Shift</kbd> + <kbd>N</kbd>  | ~ ||
@@ -58,7 +58,7 @@ VCS → VCS Operation Popup           | <kbd>Alt</kbd> + <kbd>backtick (`)</kbd>
 # Tools
 
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
--------------------------|------------------------------|------|--|--------
+-------------------------|------------------------------|----------|----------|----------
 File → New →  File              | <kbd>Alt</kbd> + <kbd>Insert</kbd>            | ~ || Use Alt+Home to go to navigation bar then move to the desired folder and then press Alt+Insert to get a new file dialog
 Tools → New Scratch File        | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Insert</kbd>    | ~ ||
 My QuickList                    | <kbd>Ctrl</kbd> + <kbd>\</kbd>                                              | ~ |WM| Shows the custom quicklist
@@ -67,7 +67,7 @@ My QuickList                    | <kbd>Ctrl</kbd> + <kbd>\</kbd>                
 # Code
 
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
--------------------------|------------------------------|------|--|--------
+-------------------------|------------------------------|----------|----------|----------
 Code → Override method                      | <kbd>Ctrl</kbd> + <kbd>O</kbd>                        | ~ | |
 Code → Implement method                     | <kbd>Ctrl</kbd> + <kbd>i</kbd>                        | ~ | |
 Code → Generate                             | <kbd>Alt</kbd> + <kbd>Insert</kbd>                    | ~ | |Depending on the context it might be translated to File → New
@@ -95,7 +95,7 @@ Edit → Find → **Highlight usage in file**| <kbd>Ctrl</kbd> + <kbd>Shift</kbd
 # Refactoring
 
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
--------------------------|------------------------------|------|--|--------
+-------------------------|------------------------------|----------|----------|----------
 Refactor → Refactor this                    | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>    | ~ | ||
 Refactor → Rename                           | <kbd>Shift</kbd> + <kbd>F6</kbd>                      | ~ | ||
 Refactor → Move                             | <kbd>F6</kbd>                                         | ~ | ||
@@ -111,7 +111,7 @@ Refactor → Extract → Extract Method        | <kbd>Ctrl</kbd> + <kbd>Alt</kbd
 # Editing
 
 Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
--------------------------|------------------------------|------|--|--------
+-------------------------|------------------------------|----------|----------|----------
 Start new line after current            | <kbd>Shift</kbd> + <kbd>↩</kbd>                                       | ~ ||
 Start new line before current           | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>↩</kbd>                       | ~ ||
 Edit → Join lines                       | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd>                     | ~ ||
@@ -139,13 +139,13 @@ Multiselect → Clone caret below         | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <
 
 Operation Name/Intention |  Default Windows Keybinding  
 -------------------------|------------------------------
-<kbd>⌘</kbd> | Command key </br>
-<kbd>⌃</kbd>  | Control key </br>
-<kbd>⌫</kbd> | Delete key </br>
-<kbd>←</kbd> | Left arrow key </br>
-<kbd>→</kbd> | Right arrow key </br>
-<kbd>↑</kbd>  | Up arrow key </br>
-<kbd>↓</kbd>  | Down arrow key </br>
-<kbd>⌥</kbd>  | Option or Alt key </br>
-<kbd>↩</kbd> | Return or Enter key </br>
-<kbd>⇧</kbd>  | Shift key </br>
+<kbd>⌘</kbd> | Command key
+<kbd>⌃</kbd>  | Control key
+<kbd>⌫</kbd> | Delete key
+<kbd>←</kbd> | Left arrow key
+<kbd>→</kbd> | Right arrow key
+<kbd>↑</kbd>  | Up arrow key
+<kbd>↓</kbd>  | Down arrow key
+<kbd>⌥</kbd>  | Option or Alt key
+<kbd>↩</kbd> | Return or Enter key
+<kbd>⇧</kbd>  | Shift key

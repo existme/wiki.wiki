@@ -4,9 +4,9 @@
    * [README](README)
    * development
       * android
-      * intelliJ
-         * [configurations](ij_configurations)
-         * [shortcuts](ij_shortcuts)
+      * IntelliJ
+         * [configurations](IntelliJ_configurations)
+         * [shortcuts](IntelliJ_shortcuts)
       * java
          * [java-collections](java-collections)
          * [java](java)

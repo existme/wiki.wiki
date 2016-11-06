@@ -50,9 +50,9 @@ View → Tool Window → Favourite View| <kbd>Alt</kbd> + <kbd>2</kbd>          
 View → Tool Window → Todo list View| <kbd>Alt</kbd> + <kbd>6</kbd>                          | ~ ||
 View → Tool Window → Structure View| <kbd>Alt</kbd> + <kbd>7</kbd>                          | ~ ||
 View → Tool Window → Version Control Window| <kbd>Alt</kbd> + <kbd>9</kbd>                  | ~ ||
-Other → Structure View              | <kbd>Alt</kbd> + <kbd>F12</kbd>                       | ~ ||
-Window → Prvious project window     | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>[</kbd>       | ~ ||
-Window → Next project window        | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>]</kbd>       | ~ ||
+Other → Structure View              | <kbd>Alt</kbd> + <kbd>F12</kbd>                        | ~ ||
+Window → **Prvious project window** | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>[</kbd>      | ~ ||
+Window → **Next project window**    | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>]</kbd>      | ~ ||
 VCS → VCS Operation Popup           | <kbd>Alt</kbd> + <kbd>backtick (`)</kbd>              | ~ ||
 
 # Tools
@@ -73,10 +73,16 @@ Code → Implement method                     | <kbd>Ctrl</kbd> + <kbd>i</kbd>  
 Code → Generate                             | <kbd>Alt</kbd> + <kbd>Insert</kbd>                    | ~ | |Depending on the context it might be translated to File → New
 Code → Surround with                        | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>       | ~ | |
 Code → Unwrap / Remove                      | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Delete</kbd>| ~ | |Works on variable which are wrapped like: <ic>LogManager.getLogger(DemoApplication.class);</ic>
-Code → Insert Live Template                 | <kbd>Ctrl</kbd> + <kbd>J</kbd>                        | ~ | |Works on variable which are wrapped like: <ic>LogManager.getLogger(DemoApplication.class);</ic>
+Code → Insert Live Template                 | <kbd>Ctrl</kbd> + <kbd>J</kbd>                        | ~ | |
 Code → Reformat Code                        | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd>                       | ~ ||
 Code → Show Reformat Dialog                 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd>    | ~ ||
-Code → Optimize Imports                     | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd>       | ~ | |Works on variable which are wrapped like: <ic>LogManager.getLogger(DemoApplication.class);</ic>
+Code → Optimize Imports                     | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>O</kbd>       | ~ | |
+Code → Move Statement Up                    | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>↑</kbd>     | ~ | | Will correctly identify the statement
+Code → Move Line/Block Up                   | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>↑</kbd>      | ~ | |
+Code → Move Statement Down                  | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>↓</kbd>     | ~ | | Will correctly identify the statement
+Code → Move Line/Block Down                 | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>↓</kbd>      | ~ | |
+Code → Move Element Right                   | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>→</kbd>    | ~ | | Move element to right in for example <ic>List<String> animals = of("elephant", " monkey ", "fish", "bird ");</ic>
+Code → Move Element Left                    | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>←</kbd>    | ~ | | Move element to left in for example <ic>List<String> animals = of("elephant", " monkey ", "fish", "bird ");</ic>
 **Compilation**|||||
 Code → Compilation → Basic                  | <kbd>Ctrl</kbd> + <kbd>Space</kbd>                    | ~ | |
 Code → Compilation → Smart Type             | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>space</kbd> | ~ | | This is good for example when you say BufferedReader buff= new ... so you can get relevant classes instead of all

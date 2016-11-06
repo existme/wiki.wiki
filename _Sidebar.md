@@ -38,6 +38,7 @@
       * [cygwin](l_cygwin)
       * [disk-management](l_disk-management)
       * [git](l_git)
+      * [mail](l_mail)
       * [mount](l_mount)
       * [permissions](l_permissions)
       * [samba](l_samba)

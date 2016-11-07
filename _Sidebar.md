@@ -10,6 +10,7 @@
       * java
          * [java-collections](java-collections)
          * [java](java)
+         * [streams](java_streams)
       * markdown
          * [bananadance](md_bananadance)
          * [markdown-cheatsheet](md_markdown-cheatsheet)

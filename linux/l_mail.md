@@ -11,7 +11,7 @@ case we use gmx.com as relay.
 #!/bin/zsh
 
 host="mail.gmx.com"
-user="existme@gmx.com"
+user="yourmail@gmx.com"
 pass="yourpassword"
 port="587"
 
@@ -36,3 +36,13 @@ sudo postmap /etc/postfix/sasl_passwd
 sudo service postfix restart
 
 ~~~
+
+# Setup forwarding
+To forward your mails to your mailbox (for example to your gmail account)
+first edit <ic>aliases</ic> file and then run  <ic>newaliases</ic>:
+
+~~~bash
+sudo vim /etc/aliases
+sudo newaliases
+~~~
+

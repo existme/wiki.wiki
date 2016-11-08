@@ -12,8 +12,8 @@
 
 # The test class
 It's important to include these two annotations on the test class:
-<ic>@RunWith(SpringRunner.class)</ic> and <ic>@SpringBootTest()</ic>.
-<ic>@RunWith</ic> runs the test as an spring test and the <ic>@SpringBootTest</ic>
+`@RunWith(SpringRunner.class)` and `@SpringBootTest()`.
+`@RunWith` runs the test as an spring test and the `@SpringBootTest`
 loads the context in test.
 ~~~java
 @RunWith(SpringRunner.class)
@@ -48,10 +48,10 @@ Name                                |  Description
 @IfProfileValue                     |
 
 # Test Configuration
-If you create <ic>src\test\resources\application.yaml</ic> file, tests would
+If you create `src\test\resources\application.yaml` file, tests would
 automatically pick that file as the configuration.
 
-Otherwise you can specify specific configuration by using <ic>@ActiveProfiles("name")</ic>
+Otherwise you can specify specific configuration by using `@ActiveProfiles("name")`
 annotation.
 # References
 

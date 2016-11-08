@@ -1,6 +1,6 @@
 # Calculate Size
 
-Use <ic>du -sh</ic> to get information about a folder size.
+Use `du -sh` to get information about a folder size.
 
 ~~~bash
 # Calculate current folder size

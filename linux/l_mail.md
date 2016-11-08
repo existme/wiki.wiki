@@ -39,7 +39,7 @@ sudo service postfix restart
 
 # Setup forwarding
 To forward your mails to your mailbox (for example to your gmail account)
-first edit <ic>aliases</ic> file and then run  <ic>newaliases</ic>:
+first edit `aliases` file and then run  `newaliases`:
 
 ~~~bash
 sudo vim /etc/aliases

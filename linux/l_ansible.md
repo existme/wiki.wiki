@@ -1,7 +1,7 @@
 # Ansible
 # Become another user
 ## Ensure the httpd service is running as root
-The default value of become_user is <ic>root</ic>
+The default value of become_user is `root`
 ~~~yaml
 - name: Ensure the httpd service is running
   service:

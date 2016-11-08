@@ -9,7 +9,7 @@ issuing:
  spring init <foldeName>
 ~~~
 
-And probably then just implementing <ic>ApplicationRunner</ic>
+And probably then just implementing `ApplicationRunner`
 [(ref)](?l=spring-arguments) interface run something.
 
 ## List dependencies
@@ -32,7 +32,7 @@ spring init -d=data-jpa,h2 -x mydir
 
 ## init Samples
 
-To initialize a project use artificate <ic>spring-boot-simple</ic>, issue:
+To initialize a project use artificate `spring-boot-simple`, issue:
 
 ~~~bash
 # will create a Maven Java project with groupId=com.existme.test2 , a
@@ -43,7 +43,7 @@ spring init -g=com.existme.test2 -a=spring-boot-simple --package=com.existme.tes
 
 ~~~
 
-To initiliaze the project into the folder <ic>my-dir</ic>, issue:
+To initiliaze the project into the folder `my-dir`, issue:
 ~~~bash
 $ spring init -d=web,jpa my-dir
 ~~~

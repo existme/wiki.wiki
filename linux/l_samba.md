@@ -5,7 +5,7 @@ The config file is located in : /etc/samba/smb.conf
 
 ## Miscrosoft Windows, resetting samba users and networking
  
-To remove samba users goto <ic>ControlPanel > User Accounts > Credential Manager</ic>,
+To remove samba users goto `ControlPanel > User Accounts > Credential Manager`,
 then click on Windows Credentials and remove the relevant "Windows Credentials".
 
 ![Windows Credential Management](img/windows-credentials.png) 
@@ -18,5 +18,5 @@ net stop workstation /y && net start workstation
 ~~~
 
 To remove disconnected network drives got the the following registry key:
-<ic>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2</ic> 
+`HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2`
 and remove redundant keys. (Not tested yet, but needs a restart)

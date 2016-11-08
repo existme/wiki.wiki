@@ -10,6 +10,6 @@
 git remote add gerrit https://{server name}/gerrit/{gitrepo}
 ```
 
-  - <ic>gitrepo</ic> could include subfolders and be like <ic>department/project</ic>.
+  - `gitrepo` could include subfolders and be like `department/project`.
   A better way of doing this properly is by checking out the repo using http url
   instead of ssh url.

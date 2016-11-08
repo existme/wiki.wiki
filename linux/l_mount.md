@@ -7,14 +7,14 @@ Install sshfs:
 sudo apt-get install sshfs
 ~~~
 
-Add the <ic>id_rsa.pub</ic> of the desired user to the <ic>authorized_keys</ic> file
+Add the `id_rsa.pub` of the desired user to the `authorized_keys` file
 on the remote machine, then issue the following command to mount the drive:
 
 ~~~shell
 sudo sshfs -o allow_other root@192.168.0.50:/ /media/pi/WD
 ~~~
 
-To add the mount permanently first edit <ic>/etc/fstab</ic>:
+To add the mount permanently first edit `/etc/fstab`:
 ~~~shell
 sudo vim /etc/fstab
 ~~~
@@ -31,7 +31,7 @@ sshfs#root@192.168.0.50:/DataVolume/shares/WD /media/pi/WD fuse _netdev,user,idm
 # Mount Problems
 
 ## blkid
-To find about the attached usb devices, use <ic>sudo blkid</ic>.
+To find about the attached usb devices, use `sudo blkid`.
 
 ~~~bash
 → sudo blkid

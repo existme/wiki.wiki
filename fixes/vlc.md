@@ -2,7 +2,7 @@
 
 # vlsub problem
 
-Open your <ic>c:\windows\system32\drivers\etc\hosts</ic> on windows as
+Open your `c:\windows\system32\drivers\etc\hosts` on windows as
 administrator, and add the following entry:
 
 ~~~bash

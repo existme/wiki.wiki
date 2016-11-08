@@ -53,9 +53,9 @@ public class SpringBootSimpleApplication implements CommandLineRunner, Applicati
     }
 }
 ~~~
-Another way of implementing it is using <ic>bean</ic>. You can add as
+Another way of implementing it is using `bean`. You can add as
 many methods that return a CommandLineRunner as you want. If you want to
-execute these in certain order, you can use the <ic>@Order</ic> annotation.
+execute these in certain order, you can use the `@Order` annotation.
 
 ~~~java
 @SpringBootApplication

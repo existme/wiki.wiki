@@ -23,7 +23,7 @@ You should add the following dependecy for that:
 </dependency>
 ~~~
 
-Another way of doing it is using <ic>Arrays.asList</ic>, but the above is
+Another way of doing it is using `Arrays.asList`, but the above is
 preferred and is more optimized
 ~~~java
 Arrays.asList("one", "two", "three")
@@ -39,7 +39,7 @@ String str = "Ken,Jeff,Chris,Ellen";
 Stream<String> stream = Stream.of(str.split(",")).collect(Collectors.toList());
 ~~~
 
-## Using <ic>Arrays</ic>
+## Using `Arrays`
 Arrays also provide a way to create lists:
 
 ~~~java

@@ -10,7 +10,7 @@ corporate proxy.
 2. Install [corkscrew](http://agroman.net/corkscrew/) for mac and follow 
     the instruction from [here](http://meinit.nl/ssh-through-a-proxy-from-your-apple-mac-os-x).
 
-3. Issue <ic>vim ~/.ssh/config</ic> and add the following code for your
+3. Issue `vim ~/.ssh/config` and add the following code for your
     remote host:
     
 ~~~
@@ -18,7 +18,7 @@ Host your.target.machine
 ProxyCommand ~/.ssh/corkscrew your.proxy.address 3128 %h %p
 ~~~
 
-4. Issue <ic>ssh your.target.machine -p 443</ic>
+4. Issue `ssh your.target.machine -p 443`
 
 The following page also describes the other methods: 
 [SSH Through or Over Proxy](https://daniel.haxx.se/docs/sshproxy.html)
@@ -31,4 +31,4 @@ ssh-copy-id user@host
 ~~~
 
 ## Installation of ssh-copy-id:
- - **MAC**: <ic>curl -L https://raw.githubusercontent.com/beautifulcode/ssh-copy-id-for-OSX/master/install.sh | sh </ic>
+ - **MAC**: `curl -L https://raw.githubusercontent.com/beautifulcode/ssh-copy-id-for-OSX/master/install.sh | sh `

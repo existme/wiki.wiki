@@ -28,7 +28,7 @@ sudo make install
 ### Problem installing automake
 Use this workaround:
 
-Since cloning from git does not preserve create timestamps, so a rebuild is triggered, issue <ic>autoreconf</ic> 
+Since cloning from git does not preserve create timestamps, so a rebuild is triggered, issue `autoreconf`
 as described below:
 ~~~
 $ autoreconf -f -i

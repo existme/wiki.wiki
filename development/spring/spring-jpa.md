@@ -10,9 +10,9 @@ See this StackOverflow [question][q1]
 
 ## No identifier specified for entity
 
-The entity should have a field which is annotated by <ic>@Id</ic>. It's
-important to see <ic>@Id</ic> attribute is referenced by <ic>javax.persistence.Id</ic>.
-Also it is important that the annotation are placed on <ic>getId()</ic> method
+The entity should have a field which is annotated by `@Id`. It's
+important to see `@Id` attribute is referenced by `javax.persistence.Id`.
+Also it is important that the annotation are placed on `getId()` method
 not on the member field itself.
 
 ~~~java

@@ -1,6 +1,6 @@
 
 # Create Link
-First create the route in <ic>wiki/config/named_routes.php</ic>, then
+First create the route in `wiki/config/named_routes.php`, then
 add the required `reference` in markdown:
 
 ~~~md

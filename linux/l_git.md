@@ -1,7 +1,7 @@
 #git
 
 # Bypass authentication in a git repo
-To bypass authentication in a git repo, add a file named <ic>.netrc</ic> ,
+To bypass authentication in a git repo, add a file named `.netrc` ,
 to the root of the repo, and add the following parameters to it:
 ~~~sh
 machine github.com login <username> password <password>

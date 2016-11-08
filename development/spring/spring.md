@@ -1,5 +1,5 @@
 # Spring banner
-Create a file named <ic>banner.txt</ic> in <ic>\src\main\resources</ic>
+Create a file named `banner.txt` in `\src\main\resources`
 folder. Use [patrokjk/AscII Art Generator](http://patorjk.com/software/taag/)
 to create a banner.
 
@@ -34,7 +34,7 @@ new SpringApplicationBuilder(SpringBootSimpleApplication.class).profiles("prod")
 # Using Spring Techonologies in Spring Boot
 The key here is to get used to some of the annotations that allow you to
 use these technologies very easily. The only thing you need to know now
-is that there is an annotation called <ic>@Enable<Technology></ic> for
+is that there is an annotation called `@Enable<Technology>` for
 each of these technologies:
 
 | Annotation              | Description                             |

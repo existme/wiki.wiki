@@ -2,9 +2,9 @@
 
 ## Installation
 ### Cygwin installation
-- Install using <ic>apt-cyg</ic>
+- Install using `apt-cyg`
 
-    <ic>apt-cyg install tmux</ic>
+    `apt-cyg install tmux`
     
 - Install from source
 
@@ -12,11 +12,11 @@
     
     <note></note>**Note for installing libevent:**
      
-    - <ic>curl -L -O https://github.com/downloads/libevent/libevent/libevent-2.0.21-stable.tar.gz</ic>
-    - <ic>tar zxf libevent-2.0.21-stable.tar.gz</ic>
+    - `curl -L -O https://github.com/downloads/libevent/libevent/libevent-2.0.21-stable.tar.gz`
+    - `tar zxf libevent-2.0.21-stable.tar.gz`
     - cd libevent-2.0.21-stable
-    - <ic>./configure --prefix=/usr</ic>
-    - <ic>make && make install</ic>
+    - `./configure --prefix=/usr`
+    - `make && make install`
 
  
  

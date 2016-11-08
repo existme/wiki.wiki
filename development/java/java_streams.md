@@ -22,7 +22,7 @@
 # Creating Streams
 
 ## Stream from values
-The Stream interface contains two static <ic>of()</ic> methods to create a sequential Stream from a single value
+The Stream interface contains two static `of()` methods to create a sequential Stream from a single value
 and multiple values:
 
 ~~~java
@@ -35,8 +35,8 @@ String str = "Ken,Jeff,Chris,Ellen";
 Stream<String> stream = Stream.of(str.split(","))
 ~~~
 
-The Stream interface also supports creating a stream using the builder pattern using the <ic>Stream.Builder<T></ic>
-interface whose instance represents a stream builder. The <ic>builder()</ic> static method of the Stream interface returns a
+The Stream interface also supports creating a stream using the builder pattern using the `Stream.Builder<T>`
+interface whose instance represents a stream builder. The `builder()` static method of the Stream interface returns a
 stream builder.
 
 ~~~java

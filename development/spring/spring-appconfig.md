@@ -2,10 +2,10 @@
 
 Different ways of configurations:
 
-- <ic>application.properties</ic>: should be located in the root class path
-- <ic>application.yml</ic>: should be located in the root class path
-- <ic>Environmental variables</ic>: good for cloud scenarios
-- <ic>Command line arguments</ic>
+- `application.properties`: should be located in the root class path
+- `application.yml`: should be located in the root class path
+- `Environmental variables`: good for cloud scenarios
+- `Command line arguments`
 
 
 **Order of configuration:**
@@ -29,7 +29,7 @@ Different ways of configurations:
 data.server=remoteserver:3030
 ~~~
 
-##  you can access by <ic>@Value</ic> annotation:
+##  you can access by `@Value` annotation:
 ~~~java
 @SpringBootApplication
 public class Test2Application {
@@ -64,7 +64,7 @@ $ DATA_SERVER=existme.com:3030 mvn spring-boot:run # On windows you should use S
 
 ## Custom Properties Prefix
 
-Using <ic>@ConfigurationProperties</ic> you can automatically configure
+Using `@ConfigurationProperties` you can automatically configure
  a class.
 
 ~~~java
@@ -91,17 +91,17 @@ public class MyAppProperties {
     }
 }
 ~~~
-If you create an <ic>application.yml</ic> in your resources folder like
+If you create an `application.yml` in your resources folder like
 this:
 ~~~yaml
 myapp:
   name: reza
   surename: shams
 ~~~
-The <ic>MyAppProperties</ic> class will be automatically configured for
+The `MyAppProperties` class will be automatically configured for
 you. It's important that you provide setters for the class otherwise,
 it cannot set the properties for you. If you want to use other file than
-<ic>application.yml</ic>, you can use <ic>@PropertySource</ic> attribute
+`application.yml`, you can use `@PropertySource` attribute
 as follows:
 ~~~java
 @SpringBootApplication
@@ -129,13 +129,13 @@ public class TestApplication {
 
 # Profile Based
 Spring allows developers to create custom properties and beans baded on
-profiles. You simply have to specify the active profile with the <ic>@ActiveProfiles</ic>
+profiles. You simply have to specify the active profile with the `@ActiveProfiles`
 annotation (when you are testing classes) or get the current environment
-and use the <ic>setActiveProfiles</ic> method. You can also use <ic>SPRING_PROFILES_ACTIVE</ic>
-environment variable or <ic>spring.profile.active</ic> property.
+and use the `setActiveProfiles` method. You can also use `SPRING_PROFILES_ACTIVE`
+environment variable or `spring.profile.active` property.
 
-You can use properties file using this format: <ic>application-{profile}.properties</ic>.
-An example would be: <ic>application-prod.properties</ic>, <ic>application-dev.properties</ic>
+You can use properties file using this format: `application-{profile}.properties`.
+An example would be: `application-prod.properties`, `application-dev.properties`
 
 You can run spring boot application with a profile by issuing:
 ~~~bash

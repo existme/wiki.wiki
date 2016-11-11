@@ -140,6 +140,10 @@ Multiselect → Add to selection          | <kbd>Alt</kbd> + <kbd>J</kbd>       
 Multiselect → Select all occurrences of selection   | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd>    | ~ ||This will select all occurrences of the select word using caret selection
 Multiselect → Clone caret below         | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>0 (zero)</kbd>       | ~ |WM|
 
+# The tricks
+Operation Name/Intention |  Default Windows Keybinding  | Mac  |Cm| Desc
+-------------------------|------------------------------|----------|----------|----------
+Scroll from source       | <kbd>Alt</kbd> + <kbd>F1</kbd> and then <kbd>↩</kbd>  | ~ || This will actually trigger Edit→Select In... 
 
 # The key glyphs
 

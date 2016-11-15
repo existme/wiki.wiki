@@ -92,7 +92,7 @@ m[a-z][A-Z][0-9]  |      |      | Book mark a folder or file
 Some keys doesn't work in vifm see a list of key codes in the following
 [bracket_notation.c][bracket_notation] file. But it should be noted 
 that there is no way to map for example ctrl+down or insert keys.
-The best option with extended keys is using `nnoremap` instead of
+The best option with **extended** keys is using `nnoremap` instead of
 `nmap`.
 
 Also you can issue `:cmap`, `:nmap`, `:qmap` commands

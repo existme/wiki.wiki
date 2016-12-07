@@ -48,6 +48,7 @@ To initiliaze the project into the folder `my-dir`, issue:
 $ spring init -d=web,jpa my-dir
 ~~~
 
+
 Other samples:
 ~~~bash
 # This command will generate a demo.zip file, but with its contents using

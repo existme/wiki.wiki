@@ -8,6 +8,14 @@ The easiest way is issuing:
 cd 'C:\windows\path'
 ~~~
 
+
+~~~
+asdfadsfasdf ads
+
+~~~
+#
+asdfadsfasdf
+
 In bash scripts you can use:
 ~~~bash
 ls `cygpath -m "C:\Users\exist\.IntelliJIdea2016.3"`

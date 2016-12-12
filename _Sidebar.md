@@ -26,6 +26,8 @@
          * [spring-log](spring-log)
          * [spring-test](spring-test)
          * [spring](spring)
+      * wiki
+         * [installation](installation)
    * fixes
       * [ij-fix](ij-fix)
       * [vlc](vlc)

@@ -30,6 +30,7 @@
          * [installation](installation)
    * fixes
       * [ij-fix](ij-fix)
+      * [mac](mac)
       * [vlc](vlc)
    * generalIT
       * [interview](gi_interview)

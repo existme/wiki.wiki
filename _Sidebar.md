@@ -45,6 +45,8 @@
       * [git](l_git)
       * [mail](l_mail)
       * [mount](l_mount)
+      * [other-commands](l_other-commands)
+      * [other-tools](l_other-tools)
       * [permissions](l_permissions)
       * [samba](l_samba)
       * [service](l_service)

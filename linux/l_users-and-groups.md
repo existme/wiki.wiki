@@ -1,5 +1,10 @@
 # Users
 
+## Find Out Who Is Logged on And What They Are Doing
+```bash
+w
+```
+
 # Groups
 
 ## Get list of all the available groups

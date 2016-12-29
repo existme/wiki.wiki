@@ -10,8 +10,9 @@
          * [shortcuts](IntelliJ_shortcuts)
       * java
          * [java-collections](java-collections)
+         * [java-generics](java-generics)
+         * [java-streams](java-streams)
          * [java](java)
-         * [streams](java_streams)
       * markdown
          * [bananadance](md_bananadance)
          * [markdown-cheatsheet](md_markdown-cheatsheet)

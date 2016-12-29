@@ -30,3 +30,11 @@ sudo crontab -e
 0 0 * * * /media/pi/My\ Book/git/wiki/git-backup-script.sh
 ~~~
 
+# Crontab environmental variables
+Crontab might suffer from the lack of default path and the executing shell. To introduce the proper parameters add the following lines before
+the definition of your jobs:
+
+```
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+```

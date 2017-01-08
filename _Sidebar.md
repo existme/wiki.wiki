@@ -6,6 +6,7 @@
       * android
       * IntelliJ
          * [configurations](IntelliJ_configurations)
+         * [plugins](IntelliJ_plugins)
          * [regx-find-and-replace](IntelliJ_regx-find-and-replace)
          * [shortcuts](IntelliJ_shortcuts)
       * java

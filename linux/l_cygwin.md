@@ -8,14 +8,6 @@ The easiest way is issuing:
 cd 'C:\windows\path'
 ~~~
 
-
-~~~
-asdfadsfasdf ads
-
-~~~
-#
-asdfadsfasdf
-
 In bash scripts you can use:
 ~~~bash
 ls `cygpath -m "C:\Users\exist\.IntelliJIdea2016.3"`
@@ -24,6 +16,12 @@ or
 
 BAR := /cygdrive/c/foo/bar
 WIN_BAR := $(shell cygpath -w ${BAR})
+~~~
+
+### Converting linux path to windows path
+Issue the following command:
+~~~bash
+cygpath -w /cygdrive/c/Users/exist/AppData/Local/Android/sdk/tools
 ~~~
 
 ## Setting up development tools on cygwin

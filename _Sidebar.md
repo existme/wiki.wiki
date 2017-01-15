@@ -2,6 +2,7 @@
    * [Home](Home)
    * [index](index)
    * [README](README)
+   * .idea
    * development
       * android
       * IntelliJ

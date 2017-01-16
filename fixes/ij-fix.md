@@ -8,4 +8,4 @@ Then open your `.zshrc` file and add the following line:
 ~~~bash
 cd $OLDPWD
 ~~~
- 
+

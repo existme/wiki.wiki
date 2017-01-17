@@ -7,7 +7,7 @@
 Abbreviation: .date
 Template Text: $date$
 
-Variables:
+Variables: 
 
     Name    |   Expression
 ------------|----------------------------

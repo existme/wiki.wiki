@@ -62,3 +62,5 @@
       * [users-and-groups](l_users-and-groups)
       * [vifm](l_vifm)
       * [vim](l_vim)
+   * notes
+      * [modeler](modeler)

@@ -38,6 +38,7 @@
       * [mac](mac)
       * [vlc](vlc)
    * generalIT
+      * [gi-genymotion](gi-genymotion)
       * [interview](gi_interview)
    * hooks
    * img

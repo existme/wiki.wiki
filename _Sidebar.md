@@ -44,12 +44,14 @@
    * img
    * linux
       * [ansible](l_ansible)
+      * [boot](l_boot)
       * [build-and-install](l_build-and-install)
       * [cron](l_cron)
       * [cut](l_cut)
       * [cygwin](l_cygwin)
       * [disk-management](l_disk-management)
       * [git](l_git)
+      * [grub](l_grub)
       * [mail](l_mail)
       * [mount](l_mount)
       * [other-commands](l_other-commands)

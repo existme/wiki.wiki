@@ -52,6 +52,7 @@
       * [disk-management](l_disk-management)
       * [git](l_git)
       * [grub](l_grub)
+      * [iterm2](l_iterm2)
       * [mail](l_mail)
       * [mount](l_mount)
       * [other-commands](l_other-commands)

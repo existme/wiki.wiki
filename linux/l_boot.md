@@ -22,7 +22,8 @@ cat /var/log/dmesg
 sudo vim /etc/default/grub
 ~~~
 
-In `GRUB_CMDLINE_LINUX_DEFAULT` section remove `quiet` from options, then run:
+In `GRUB_CMDLINE_LINUX_DEFAULT` section remove `quiet` and `splash` from options, then run:
+
 ~~~bash
 sudo update-grub
 ~~~

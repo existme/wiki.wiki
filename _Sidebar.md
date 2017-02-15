@@ -35,6 +35,7 @@
          * [installation](installation)
    * fixes
       * [ij-fix](ij-fix)
+      * [kodi](kodi)
       * [mac](mac)
       * [vlc](vlc)
    * generalIT

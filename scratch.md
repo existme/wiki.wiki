@@ -39,3 +39,29 @@ tags: <tag>apt apt-get search dpkg find deb</tag>
 exec "setxkbmap -layout us,ir -option grp:alt_shift_toggle"
 ~~~
 tags: <tag>toggle keyboard layout language</tag>  
+<hr>  
+##<red>**Purpose**</red>: Traces what went wrong in an application  
+2017-07-10 02:12:06
+~~~sh
+strace wifi-radar 2>&1|less
+~~~
+tags: <tag>trace debug troubleshoot</tag>  
+<hr>  
+##<red>**Purpose**</red>: Gives a rw-rw-rw- access to a file  
+2017-07-10 02:13:42
+~~~sh
+sudo chmod 666 /var/log/wifi-radar.log
+
+#or use [ugoa][-+=][rwxXst]
+#
+# - u : user        r : read
+# - g : group       w : write
+# - o : other       x : execute
+# - a : all         X : execute/search only if the file is a 
+#                       directory or already has execute permission for some user
+#                   s : set user or group ID on execution
+#                   t : restricted deletion flag or sticky bit
+
+sudo chmod a+rw /var/log/wifi-radar.log
+~~~
+tags: <tag>chown chmod file mod change</tag>  

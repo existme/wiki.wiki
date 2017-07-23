@@ -1,11 +1,11 @@
    
-##<red>**Purpose**</red>: Lists the current keybinding in ZSH  
+##<red>**Purpose**</red>: Lists the current keybinding in ZSH 
 2017-07-23 13:04:07
 ~~~sh
 bindkey
 ~~~
 
-tags: <tag>list keymap binding zsh keybinding</tag>  
+tags: <tag>list keymap binding zsh keybinding map</tag>  
 
 
 <hr>   

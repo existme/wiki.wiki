@@ -1,3 +1,35 @@
+   
+##<red>**Purpose**</red>: test  
+
+##<red>**Purpose**</red>: Lists the current keybinding in ZSH  
+2017-07-23 13:04:07
+~~~sh
+bindkey
+~~~
+
+tags: <tag>list keymap binding zsh</tag>  
+
+
+<hr>   
+##<red>**Purpose**</red>: ZSH reference [card](http://www.bash2zsh.com/zsh_refcard/refcard.pdf)  
+2017-07-23 11:59:33
+~~~sh
+http://www.bash2zsh.com/zsh_refcard/refcard.pdf
+~~~
+
+tags: <tag>zsh card cheetsheet</tag>  
+
+<hr>   
+##<red>**Purpose**</red>: See where package is installed  
+2017-07-23 11:56:36
+~~~sh
+sudo dpkg -L note
+~~~
+
+tags: <tag>package installed folder</tag>  
+
+<hr>
+
 ## **Purpose**: Amplifies the volume
 2017-07-09 22:33:28
 ~~~bash

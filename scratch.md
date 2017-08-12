@@ -1,4 +1,15 @@
    
+##<red>**Purpose**</red>: the only stow that worked  
+2017-08-12 21:35:36
+~~~sh
+stow --restow -- firefox
+~~~
+
+tags: <tag>stow</tag>  
+
+<hr>
+
+   
 ##<red>**Purpose**</red>: Lists the current keybinding in ZSH 
 2017-07-23 13:04:07
 ~~~sh

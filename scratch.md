@@ -1,11 +1,11 @@
    
-##<red>**Purpose**</red>: the only stow that worked  
-2017-08-12 21:35:36
+##<red>**Purpose**</red>: With gnome-desktop-item-edit you can edit or create a new shortcut  
+2017-08-13 11:02:00
 ~~~sh
-stow --restow -- firefox
+gnome-desktop-item-edit ~/Desktop --create-new
 ~~~
 
-tags: <tag>stow</tag>  
+tags: <tag>#icon #new #gnome #shortcut</tag>  
 
 <hr>
 

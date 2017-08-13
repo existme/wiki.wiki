@@ -1,4 +1,15 @@
    
+##<red>**Purpose**</red>: List all monospace fonts installed on a linux environment  
+2017-08-13 23:27:22
+~~~sh
+fc-list :mono
+~~~
+
+tags: <tag>font list find mono all</tag>  
+
+<hr>
+
+   
 ##<red>**Purpose**</red>: With gnome-desktop-item-edit you can edit or create a new shortcut  
 2017-08-13 11:02:00
 ~~~sh

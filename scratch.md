@@ -1,4 +1,16 @@
    
+##<red>**Purpose**</red>: Remove dangling objects from git  
+2017-08-28 02:49:17
+~~~sh
+git filter-branch --index-filter 'git rm -r --cached --ignore-unmatch unwanted_folder' --prune-empty
+git gc --aggressive --prune
+~~~
+
+tags: <tag>git gc prune fck remove dangling</tag>  
+
+<hr>
+
+   
 ##<red>**Purpose**</red>: Firefox session crash reporting problem  
 2017-08-28 02:43:27
 ~~~sh

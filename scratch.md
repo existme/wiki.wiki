@@ -1,4 +1,15 @@
    
+##<red>**Purpose**</red>: Firefox session crash reporting problem  
+2017-08-28 02:43:27
+~~~sh
+Disable session manager plugin and check privacy settings of firefox
+~~~
+
+tags: <tag>firefox session prevent</tag>  
+
+<hr>
+
+   
 ##<red>**Purpose**</red>: List all monospace fonts installed on a linux environment  
 2017-08-13 23:27:22
 ~~~sh

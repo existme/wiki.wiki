@@ -1,4 +1,25 @@
    
+##<red>**Purpose**</red>: Where to get free sound effects?  
+2017-09-03 21:43:17
+
+[https://freesound.org/browse/tags/beep/](https://freesound.org/browse/tags/beep/)
+
+tags: <tag>sound mp3 wave ogg free</tag>  
+
+<hr>
+
+   
+##<red>**Purpose**</red>: Findout aliases are set from which file in zsh  
+2017-09-03 21:40:17
+~~~sh
+zsh -x > tmp/log 2>&1
+~~~
+Then you should press `ctrl+c` or type `exit`, to break the running zsh.
+
+tags: <tag>zsh find alias variable set</tag>  
+
+<hr>
+   
 ##<red>**Purpose**</red>: Remove dangling objects from git  
 2017-08-28 02:49:17
 ~~~sh

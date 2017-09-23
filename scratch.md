@@ -1,4 +1,17 @@
    
+##<red>**Purpose**</red>: install flux  
+2017-09-23 02:24:56
+~~~sh
+sudo add-apt-repository ppa:nathan-renniewaldock/flux
+sudo apt-get update
+sudo apt-get install fluxgui
+~~~
+
+tags: <tag>#flux #install</tag>  
+
+<hr>
+
+   
 ##<red>**Purpose**</red>: Where to get free sound effects?  
 2017-09-03 21:43:17
 

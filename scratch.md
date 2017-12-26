@@ -1,4 +1,15 @@
    
+##<red>**Purpose**</red>: alsa  
+2017-12-26 20:10:21
+~~~sh
+http://www.nicknorton.net/?q=node/13
+~~~
+
+tags: <tag></tag>  
+
+<hr>
+
+   
 ##<red>**Purpose**</red>: install flux  
 2017-09-23 02:24:56
 ~~~sh
